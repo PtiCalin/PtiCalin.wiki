@@ -22,7 +22,7 @@ Explore active tools, plugins, and development work.
 The external tools, libraries, and references that support your dev & vault workflow.
 
 - [🧰 Development Tools](./Dev-Resources)
-- [📚 Learning Resources](./Learning-Resources)
+- [📚 Learning Resources](./📚 Learning-Resources)
 - [🔗 Reference Libraries](./Reference-Libraries)
 
 ---
