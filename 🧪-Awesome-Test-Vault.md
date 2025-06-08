@@ -1,6 +1,6 @@
 > _A living lab for modular structure, plugin testing, content scaffolding, and vault automation. _
 
-The **Awesome Test Vault** is my primary experimental vault.  
+The **[Awesome Test Vault](https://github.com/PtiCalin/Awesome-Test-Vault)** is my primary experimental vault.  
 It’s where I:
 - Build and test new Obsidian plugin concepts (via VaultOS)
 - Design templates, workflows, and YAML systems
