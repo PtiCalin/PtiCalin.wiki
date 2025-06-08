@@ -52,13 +52,3 @@ From local AI models to terminal tools, this page documents the full stack that 
 | **BRAT** (Beta Plugin Loader) | Used to load in-development VaultOS plugins during testing. |
 | **Make.md** | Alternative to standard Obsidian layout — used for visual testing in some modules. |
 
----
-
-## 🔗 Online Platforms & APIs
-
-| Resource | Usage |
-|----------|-------|
-| [GitHub](https://github.com/PtiCalin) | Hosting for all public-facing plugins, CLI tools, and gists. |
-| [Gists](https://gist.github.com/PtiCalin) | Experimental and mini CLI scripts. |
-| [npm](https://www.npmjs.com/) | Package manager used for plugin dependency tracking and publishing. |
-
