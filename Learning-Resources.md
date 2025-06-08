@@ -53,6 +53,15 @@ This collection focuses on quality, modularity, and longevity — everything lis
 
 ---
 
+## 🧠 Theory & Methodology
+
+Explore how I approach learning from both a design and cognitive perspective.
+
+- [🧠 Pedagogic Theory](./Pedagogic-Theory)
+- [🧑‍🏫 Interactive Lesson Design](./Interactive-Lesson-Design)
+
+---
+
 ## 🧾 Vault Integration Notes
 
 - 🧪 All learning resources are distilled into structured templates inside `Learnings/`
