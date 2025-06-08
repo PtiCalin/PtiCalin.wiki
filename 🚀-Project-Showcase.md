@@ -1,5 +1,3 @@
-# 🚀 Project Showcase
-
 > _A curated highlight reel of my favorite creations — where structure meets creativity, and every repo is a building block in the VaultOS ecosystem._
 
 These projects power the systems, workflows, and magic behind my personal vault and public-facing tools. Each one is built with intention, modularity, and joy.
