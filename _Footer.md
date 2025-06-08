@@ -13,6 +13,6 @@ _Thanks for exploring my knowledge garden._
 
 <br>
 
-[🏠 Return to Main Wiki Page](../wiki) · [📦 View All Projects](https://github.com/PtiCalin) · [💬 Contact Me](mailto:charliebouchard.info@gmail.com)
+[🏠 Return to Main Wiki Page](../wiki) · [📦 View All Projects](https://github.com/PtiCalin) · [💬 Contact Me]()
 
 </div>
