@@ -1,5 +1,3 @@
-# 📚 Repository Index
-
 > _A full list of my public repositories, organized by category and purpose._  
 > Use this index to explore the breadth of tools, experiments, and systems I'm actively building and maintaining.
 
