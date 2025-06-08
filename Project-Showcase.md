@@ -10,9 +10,10 @@ These projects power the systems, workflows, and magic behind my personal vault 
 
 | Project | Description |
 |--------|-------------|
-| [**VaultOS**](https://github.com/PtiCalin/vaultos) | 🎛️ The modular plugin system powering my Obsidian vault — supports subplugins, automation, CLI tools, and more. |
+| [**VaultOS**](https://github.com/PtiCalin/vaultos) | 🎛️ The modular plugin system powering my Obsidian vault — supports subplugins, automation, CLI tools & more. |
 | [**Awesome Test Vault**](https://github.com/PtiCalin/Awesome-Test-Vault) | 🧪 My digital lab for structured notes, plugin testing, YAML templates, and spatial vault design. |
 | [**vaultos-plugin-template**](https://github.com/PtiCalin/vaultos-plugin-template) | 🏗️ A standardized GitHub repo structure for building Obsidian plugins the VaultOS way — with CI, templates, and clean scaffolding. |
+| [**temp_repo-obsidian-plugin**](https://github.com/PtiCalin/temp_repo-obsidian-plugin) | ⚙️ A sandbox plugin repo to experiment with plugin layout, structure, GitHub templates, and test scaffolds. |
 
 ---
 
@@ -26,28 +27,21 @@ These projects power the systems, workflows, and magic behind my personal vault 
 
 ---
 
-## 🌐 Polyglot Utility Suite
+## 🛠️ CLI Tools & Script Helpers
 
-| Project | Description |
-|--------|-------------|
-| [**vault_registry.go**](https://github.com/PtiCalin/vault_registry.go) | 📇 Vault content registry and ID mapping system — written in Go for performance and CLI flexibility. |
-| [**generate_manifest.lua**](https://github.com/PtiCalin/generate_manifest.lua) | 📜 Generates plugin manifests and YAML metadata — helps manage Obsidian plugin structure. |
-| [**yaml_to_json.exs**](https://github.com/PtiCalin/yaml_to_json.exs) | 🔁 Converts YAML to JSON for scripting pipelines — part of the vault automator utilities. |
-| [**alignment_mapper.exs**](https://github.com/PtiCalin/alignment_mapper.exs) | 🧭 Maps Veridonia’s alignment web system — foundational tool for RPG character interaction logic. |
-| [**vault_plot.r**](https://github.com/PtiCalin/vault_plot.r) | 📊 R-based visualization of vault metrics, plugin usage, and content growth over time. |
+Beyond full-scale repos, I maintain lightweight, task-specific tools for vault management, automation, and developer flow — often as Gists:
 
----
+| Tool | Description |
+|------|-------------|
+| [📂 `vault-like-structure.sh`](https://github.com/PtiCalin/vault-like-structure.sh) | Bootstrap a modular folder structure for your vault, with optional presets for type (learning, dev, worldbuilding). |
+| [🗃️ `vault-sorter.py`](https://github.com/PtiCalin/vault-sorter.py) | Sort and relocate files across your vault using metadata logic. |
+| [🧠 PtiCalin Gists](https://gist.github.com/PtiCalin) | A growing archive of Bash, Python, PowerShell, and hybrid scripts for Obsidian vault workflows, local dev automations, and GitHub sync. |
 
-## 🛠️ System Scripts & Helpers
-
-| Project | Description |
-|--------|-------------|
-| [**vault-like-structure.sh**](https://github.com/PtiCalin/vault-like-structure.sh) | 📂 Bootstraps a vault folder hierarchy with smart presets (e.g., Knowledge Vault, Dev Vault, Worldbuilder). |
-| [**vault-sorter.py**](https://github.com/PtiCalin/vault-sorter.py) | 🗃️ Scans files and moves them into correct folders based on YAML metadata (section, type, category, etc). |
+> _From autogenerating plugin manifests to watching folders for animation bundles, my gists are experimental playgrounds and productivity multipliers._
 
 ---
 
-## 🧪 Experimental / In Development
+## 🧪 Experimental & In Development
 
 | Project | Description |
 |--------|-------------|
@@ -57,5 +51,4 @@ These projects power the systems, workflows, and magic behind my personal vault 
 
 ---
 
-📚 For a full list of repositories, check the [Repository Index](./Repository-Index).
-
+📚 For a complete list of public projects, visit the [Repository Index](./Repository-Index).
