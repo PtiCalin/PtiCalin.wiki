@@ -13,6 +13,6 @@ _Thanks for exploring my knowledge garden._
 
 <br>
 
-[🏠 Return to Main Wiki Page](../wiki) · [📦 View All Projects](https://github.com/PtiCalin) · [💬 Contact Me]()
+[🏠 Return to Main Wiki Page](../wiki) · [📦 View All Projects](https://github.com/PtiCalin) · [💬 Contact Me](https://github.com/PtiCalin/PtiCalin/issues)
 
 </div>
