@@ -1,5 +1,3 @@
-# 📚 Learning Resources
-
 > _A  list of courses, references, and tools that support my learning journey
 
 This collection focuses on quality, modularity, and longevity — everything listed here is either in active use or integrated into my vault as structured notes, templates, or exercises.
